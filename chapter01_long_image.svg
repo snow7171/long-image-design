@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="6200" viewBox="0 0 1200 6200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f1a"/>
+      <stop offset="100%" stop-color="#1f3b32"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { font: 700 76px 'Noto Serif CJK SC','Source Han Serif SC','PingFang SC',serif; fill: #edf5f1; }
+      .subtitle { font: 600 42px 'Noto Sans CJK SC','Source Han Sans SC','PingFang SC',sans-serif; fill: #b8dfc6; }
+      .h2 { font: 700 52px 'Noto Serif CJK SC','Source Han Serif SC','PingFang SC',serif; fill: #c0e8d0; }
+      .body { font: 400 34px 'Noto Sans CJK SC','Source Han Sans SC','PingFang SC',sans-serif; fill: #edf5f1; }
+      .small { font: 400 24px 'Noto Sans CJK SC','Source Han Sans SC','PingFang SC',sans-serif; fill: #9bb9ab; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="6200" fill="url(#bg)"/>
+
+  <g opacity="0.2" stroke="#35614f" stroke-width="2">
+    <line x1="120" y1="270" x2="1080" y2="270"/><line x1="120" y1="700" x2="1080" y2="700"/>
+    <line x1="120" y1="1130" x2="1080" y2="1130"/><line x1="120" y1="1560" x2="1080" y2="1560"/>
+    <line x1="120" y1="1990" x2="1080" y2="1990"/><line x1="120" y1="2420" x2="1080" y2="2420"/>
+    <line x1="120" y1="2850" x2="1080" y2="2850"/><line x1="120" y1="3280" x2="1080" y2="3280"/>
+    <line x1="120" y1="3710" x2="1080" y2="3710"/><line x1="120" y1="4140" x2="1080" y2="4140"/>
+    <line x1="120" y1="4570" x2="1080" y2="4570"/><line x1="120" y1="5000" x2="1080" y2="5000"/>
+    <line x1="120" y1="5430" x2="1080" y2="5430"/>
+  </g>
+
+  <text x="100" y="145" class="subtitle">系列：一张保单背后的人类风险简史｜第 1/12 章</text>
+  <text x="100" y="260" class="title">第 1 章｜世界上第一张保单，</text>
+  <text x="100" y="360" class="title" fill="#b8dfc6">写在一张羊皮纸上</text>
+
+  <text x="100" y="470" class="subtitle">1347 年的地中海，一份羊皮纸契约第一次把“万一出事谁来赔”写成白纸黑字。</text>
+  <text x="100" y="530" class="subtitle">从赌运气，到立规矩。</text>
+
+  <g filter="url(#shadow)">
+    <rect x="750" y="170" width="380" height="450" fill="#122922" stroke="#8dc7aa" stroke-width="3"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/2/20/Genoa_harbor.jpg" x="765" y="185" width="350" height="390" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <text x="760" y="650" class="small">热那亚港（资料图）</text>
+
+  <g>
+    <text x="100" y="840" class="h2">一、一个叫勒克维伦的商人</text>
+    <rect x="90" y="880" width="1020" height="600" rx="24" fill="#132d26" stroke="#5f9b80" stroke-width="2"/>
+    <text x="130" y="945" class="body">1347 年 10 月 23 日，热那亚。乔治·勒克维伦与船长巴萨罗穆·巴索签下一份</text>
+    <text x="130" y="995" class="body">“虚假借款”契约（mutuum）。表面是借款，实质是保险：</text>
+    <text x="130" y="1055" class="body">• 船平安抵达马尤卡：借款无需归还（相当于保费）。</text>
+    <text x="130" y="1110" class="body">• 船在途中遇险：借款需偿还（相当于赔付）。</text>
+    <text x="130" y="1170" class="body">这纸羊皮并不华丽，却把“风险转移”正式写进商业规则。</text>
+  </g>
+
+  <g>
+    <text x="100" y="1620" class="h2">二、在保险出现之前，商人们靠什么活？</text>
+    <rect x="90" y="1660" width="1020" height="760" rx="24" fill="#132d26" stroke="#5f9b80" stroke-width="2"/>
+    <text x="130" y="1730" class="body">14 世纪地中海贸易繁荣，但每次出海都像豪赌。为抗风险，商人主要依赖：</text>
+    <text x="130" y="1790" class="body">1）分散装船：不把鸡蛋放在同一艘船上；</text>
+    <text x="130" y="1845" class="body">2）共同海损：抛货保船，损失按比例分摊；</text>
+    <text x="130" y="1900" class="body">3）冒险借贷：船到还本付息，船沉免还。</text>
+    <text x="130" y="1970" class="body">教会禁高利贷后，冒险借贷空间缩小，保险便在“借款外衣”下诞生。</text>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/0/01/Carte_des_principales_routes_commerciales_de_la_M%C3%A9diterran%C3%A9e_au_Moyen_%C3%82ge.jpg" x="760" y="2020" width="350" height="240" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="750" y="2010" width="370" height="260" fill="none" stroke="#8dc7aa" stroke-width="2"/>
+  </g>
+
+  <g>
+    <text x="100" y="2570" class="h2">三、为什么是热那亚？</text>
+    <rect x="90" y="2610" width="1020" height="720" rx="24" fill="#132d26" stroke="#5f9b80" stroke-width="2"/>
+    <text x="130" y="2680" class="body">保险诞生需要三要素：高频贸易、金融公证体系、灵活法律环境。</text>
+    <text x="130" y="2740" class="body">热那亚三者兼具，因此成为海上保险的制度起点。</text>
+    <text x="130" y="2810" class="body">其后佛罗伦萨、巴塞罗那不断完善法令与标准保单，</text>
+    <text x="130" y="2865" class="body">从 1347 到 1524，不到两百年，保险完成制度化飞跃。</text>
+  </g>
+
+  <g>
+    <text x="100" y="3490" class="h2">四、一张保单改变了什么？</text>
+    <rect x="90" y="3530" width="1020" height="820" rx="24" fill="#132d26" stroke="#5f9b80" stroke-width="2"/>
+    <text x="130" y="3600" class="body">它证明：风险可以定价，也可以通过契约转移。</text>
+    <text x="130" y="3660" class="body">从“要么自己扛，要么不出海”，到“你出海，我承险，各取所需”。</text>
+    <text x="130" y="3730" class="body">这一步提升了商业勇气，推动远航、信贷、证券与现代金融底层建设。</text>
+    <text x="130" y="3800" class="body">Insurance 与 Policy 的组合，本质是“承诺为勇气兜底”。</text>
+  </g>
+
+  <g>
+    <text x="100" y="4500" class="h2">【下章预告】</text>
+    <rect x="90" y="4540" width="1020" height="460" rx="24" fill="#11261f" stroke="#5f9b80" stroke-width="2"/>
+    <text x="130" y="4620" class="body">1688 年，伦敦塔附近的劳埃德咖啡馆里，船东、商人、承保人围桌而坐，</text>
+    <text x="130" y="4680" class="body">一边喝咖啡，一边讨论“谁来承保下一艘开往新大陆的船”。</text>
+    <text x="130" y="4740" class="body">下一章：劳合社的咖啡馆——保险业是怎么在聊天里长出来的。</text>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/8/8b/Lloyds_Coffee_House_%281688%29_engraving.jpg" x="760" y="4780" width="350" height="200" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <text x="100" y="6120" class="small">Long Image Concept · Chapter 01 · 风险、契约与秩序</text>
+</svg>
